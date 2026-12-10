@@ -319,7 +319,7 @@ def run_pings(
 
         # for the first frame, we need more iterations to do the initialization (warm-up)
         if config.gs_on:
-            # when train gs we do not do SDF training seperately except for the first frame
+            # when train gs we do not do SDF training separately except for the first frame
             cur_iter_num = config.iters * config.init_iter_ratio if mapper.sdf_train_frame_count == 1 else 0 
             check_freeze_frame_count = mapper.gs_train_frame_count
         else:
